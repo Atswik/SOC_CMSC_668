@@ -1,0 +1,13 @@
+[server]
+maxUploadSize = 10
+
+[client]
+toolbarMode = "viewer"
+
+[theme]
+base = "light"
+primaryColor = "#285951"
+backgroundColor = "#f7f8f7"
+secondaryBackgroundColor = "#eef2ef"
+textColor = "#172321"
+font = "-apple-system, BlinkMacSystemFont, Helvetica Neue, Helvetica, Arial, sans-serif"

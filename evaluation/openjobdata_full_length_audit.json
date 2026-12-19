@@ -1,0 +1,67 @@
+{
+  "model_tokenizer": "Alibaba-NLP/gte-modernbert-base",
+  "jobs": 100000,
+  "input": "title plus full description, data:image base64 payloads removed",
+  "image_payloads_removed": 6,
+  "raw_max_characters": [
+    232373,
+    "ashbyhq:glimpse/767a3a59-53d6-4306-afae-6b05a265ba82"
+  ],
+  "clean_max_characters": [
+    38589,
+    "bamboohr:ems/235"
+  ],
+  "median_tokens": 682,
+  "p90_tokens": 1319,
+  "p99_tokens": 2064,
+  "max_tokens": 9580,
+  "max_token_job_id": "icims:careers-rfacareers.icims.com/1128",
+  "over_512": 66871,
+  "over_1024": 22831,
+  "over_2048": 1057,
+  "over_4096": 47,
+  "over_8192": 2,
+  "top_10": [
+    [
+      9580,
+      "icims:careers-rfacareers.icims.com/1128"
+    ],
+    [
+      8338,
+      "bamboohr:ems/235"
+    ],
+    [
+      6435,
+      "icims:careers-rfacareers.icims.com/1135"
+    ],
+    [
+      6258,
+      "bamboohr:ems/205"
+    ],
+    [
+      5831,
+      "jazzhr:city/Z2azK9onJp"
+    ],
+    [
+      5757,
+      "ashbyhq:twelve-labs/d24bd28b-fa3d-4093-8af7-b4069221bdb6"
+    ],
+    [
+      5599,
+      "greenhouse:coupanginternal/8118871"
+    ],
+    [
+      5468,
+      "greenhouse:coupanginternal/8073877"
+    ],
+    [
+      5462,
+      "greenhouse:givedirectly/4736976005"
+    ],
+    [
+      5439,
+      "greenhouse:coupanginternal/8163651"
+    ]
+  ],
+  "elapsed_seconds": 60.4
+}

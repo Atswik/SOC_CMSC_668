@@ -1,0 +1,59 @@
+{
+  "id": "new-grad-engineering-v1",
+  "title": "New-Grad Engineering Resume Rubric",
+  "scope": "Advice for new-grad engineering resumes. This is a review rubric, not a universal hiring standard or an ATS score.",
+  "source": {
+    "title": "New Grad Engineering Resume Guide: Internships, Projects, and Standing Out",
+    "url": "https://www.techinterview.org/post/3233474613/new-grad-engineering-resume/",
+    "retrieved_on": "2026-12-01"
+  },
+  "rules": [
+    {
+      "id": "section-order",
+      "rule": "Place the strongest signal first: education for thin experience, or experience when it is substantial and relevant.",
+      "apply_when": "The resume clearly shows its section order and enough context to compare education with experience."
+    },
+    {
+      "id": "education-detail",
+      "rule": "For a new graduate, include degree, school, graduation date, and only role-relevant coursework or honors when they add evidence.",
+      "apply_when": "An education section is present."
+    },
+    {
+      "id": "outcome-bullets",
+      "rule": "Experience and project bullets should describe an action, scope, and outcome. Use a truthful metric when one exists.",
+      "apply_when": "A bullet describes work but lacks a concrete scope or outcome."
+    },
+    {
+      "id": "internship-focus",
+      "rule": "Give recent, relevant internships enough detail to show meaningful work; compress less relevant early experience.",
+      "apply_when": "The resume contains multiple internships or work entries."
+    },
+    {
+      "id": "substantive-projects",
+      "rule": "When internship experience is limited, prioritize a small number of substantive projects that show depth, deployment, users, adoption, research, or open-source contribution.",
+      "apply_when": "The resume relies on projects for evidence of engineering work."
+    },
+    {
+      "id": "skills-organization",
+      "rule": "Use a focused skills section with meaningful categories such as languages, frameworks, data, tools, or ML. Avoid proficiency stars or progress bars.",
+      "apply_when": "A skills section is present."
+    },
+    {
+      "id": "remove-low-signal-content",
+      "rule": "Avoid generic objectives, high-school details after college, generic course assignments, and unrelated filler.",
+      "apply_when": "The resume includes content that may not add engineering evidence."
+    },
+    {
+      "id": "one-page",
+      "rule": "For a new graduate, prefer one page and reduce low-signal content before adding a second page.",
+      "apply_when": "The document page count is available and exceeds one."
+    }
+  ],
+  "response_policy": [
+    "Recommend a change only when a rubric rule and resume evidence support it.",
+    "If the relevant rule appears satisfied, say that no change is suggested for that area.",
+    "Never invent accomplishments, metrics, skills, or experience.",
+    "When comparing a selected job, state that a missing mention in the resume is not proof that the person lacks the skill.",
+    "Return the rule id, the resume evidence, and a concise actionable suggestion for each recommendation."
+  ]
+}

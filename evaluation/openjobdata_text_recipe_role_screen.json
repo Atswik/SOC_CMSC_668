@@ -1,0 +1,160 @@
+{
+  "rubric": "Assistant role-family screen based mainly on job titles; description excerpts were checked for ambiguous roles. 2=direct role-family fit; 1=adjacent or unclear; 0=clear mismatch. This is not independent human ground truth or application eligibility.",
+  "profiles": [
+    {
+      "profile_id": "backend",
+      "current": {
+        "direct_at_10": 0.4,
+        "plausible_at_10": 0.9,
+        "ndcg_at_10": 0.903
+      },
+      "compact": {
+        "direct_at_10": 0.4,
+        "plausible_at_10": 0.9,
+        "ndcg_at_10": 0.927
+      }
+    },
+    {
+      "profile_id": "frontend",
+      "current": {
+        "direct_at_10": 0.2,
+        "plausible_at_10": 0.3,
+        "ndcg_at_10": 0.713
+      },
+      "compact": {
+        "direct_at_10": 0.3,
+        "plausible_at_10": 0.5,
+        "ndcg_at_10": 0.91
+      }
+    },
+    {
+      "profile_id": "data",
+      "current": {
+        "direct_at_10": 0.2,
+        "plausible_at_10": 0.9,
+        "ndcg_at_10": 0.963
+      },
+      "compact": {
+        "direct_at_10": 0.2,
+        "plausible_at_10": 0.7,
+        "ndcg_at_10": 0.739
+      }
+    },
+    {
+      "profile_id": "devops",
+      "current": {
+        "direct_at_10": 0.1,
+        "plausible_at_10": 0.9,
+        "ndcg_at_10": 0.952
+      },
+      "compact": {
+        "direct_at_10": 0.1,
+        "plausible_at_10": 0.9,
+        "ndcg_at_10": 0.956
+      }
+    },
+    {
+      "profile_id": "security",
+      "current": {
+        "direct_at_10": 0.1,
+        "plausible_at_10": 0.2,
+        "ndcg_at_10": 0.797
+      },
+      "compact": {
+        "direct_at_10": 0.1,
+        "plausible_at_10": 0.2,
+        "ndcg_at_10": 1.0
+      }
+    }
+  ],
+  "grades": {
+    "backend": {
+      "866": 2,
+      "177": 1,
+      "406": 2,
+      "951": 1,
+      "98": 2,
+      "484": 2,
+      "886": 1,
+      "478": 1,
+      "154": 0,
+      "285": 1,
+      "412": 1,
+      "102": 0
+    },
+    "frontend": {
+      "444": 2,
+      "273": 2,
+      "406": 1,
+      "578": 0,
+      "951": 0,
+      "154": 0,
+      "644": 0,
+      "869": 0,
+      "438": 0,
+      "889": 0,
+      "415": 1,
+      "98": 0,
+      "484": 2,
+      "886": 1,
+      "144": 0
+    },
+    "data": {
+      "694": 2,
+      "431": 2,
+      "177": 1,
+      "616": 1,
+      "312": 1,
+      "639": 1,
+      "951": 1,
+      "412": 1,
+      "478": 1,
+      "492": 0,
+      "866": 0,
+      "98": 0,
+      "834": 1
+    },
+    "devops": {
+      "285": 2,
+      "177": 1,
+      "994": 1,
+      "866": 1,
+      "154": 1,
+      "917": 1,
+      "980": 1,
+      "75": 0,
+      "478": 1,
+      "98": 1,
+      "412": 1,
+      "284": 1,
+      "315": 0
+    },
+    "security": {
+      "75": 1,
+      "565": 2,
+      "312": 0,
+      "200": 0,
+      "98": 0,
+      "478": 0,
+      "951": 0,
+      "834": 0,
+      "801": 0,
+      "886": 0,
+      "866": 0,
+      "320": 0,
+      "433": 0,
+      "492": 0,
+      "412": 0
+    }
+  },
+  "current_mean": {
+    "direct_at_10": 0.2,
+    "plausible_at_10": 0.64,
+    "ndcg_at_10": 0.866
+  },
+  "compact_mean": {
+    "direct_at_10": 0.22,
+    "plausible_at_10": 0.64,
+    "ndcg_at_10": 0.906
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "backend",
+    "summary": "Backend Python engineer",
+    "redacted_text": "Software engineer with three years of Python backend development. Built FastAPI services, REST APIs, SQL data models, and Docker deployments on AWS.",
+    "skills": ["Python", "FastAPI", "SQL", "Docker", "AWS"]
+  },
+  {
+    "id": "frontend",
+    "summary": "Frontend React engineer",
+    "redacted_text": "Frontend engineer with three years of JavaScript, TypeScript, React, and responsive web application development. Collaborated with product and design teams.",
+    "skills": ["JavaScript", "TypeScript", "React"]
+  },
+  {
+    "id": "data",
+    "summary": "Data analyst and data scientist",
+    "redacted_text": "Data professional with Python, SQL, Pandas, NumPy, and machine learning experience. Built data pipelines, analyzed datasets, and presented findings.",
+    "skills": ["Python", "SQL", "Pandas", "NumPy", "Machine Learning"]
+  },
+  {
+    "id": "devops",
+    "summary": "Cloud and DevOps engineer",
+    "redacted_text": "DevOps engineer with Docker, AWS, Azure, Python automation, CI/CD, infrastructure monitoring, and deployment experience.",
+    "skills": ["Docker", "AWS", "Azure", "Python"]
+  },
+  {
+    "id": "security",
+    "summary": "Cybersecurity analyst",
+    "redacted_text": "Security analyst with experience in threat detection, incident response, vulnerability assessment, cloud security, Python scripting, and SQL investigation.",
+    "skills": ["Python", "SQL"]
+  }
+]

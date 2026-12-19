@@ -1,0 +1,41 @@
+# Local Python environments and caches
+.venv/
+.uv-cache/
+.model-cache/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Local editor, presentation, and course artifacts
+.codex-build/
+.codex-finalizer/
+.presentation-build/
+output/
+/diagrams/*
+!/diagrams/resume_job_system_design_conceptual.svg
+!/diagrams/resume_job_system_design_detailed.svg
+*.doc
+*.docx
+
+# Downloaded jobs, vectors, model artifacts, and private saved jobs
+data/*
+!data/jobicy_jobs.json
+!data/jobicy_index.npz
+!data/jobicy_index_metadata.json
+!data/resume_rubric/
+!data/resume_rubric/new_grad_engineering_v1.json
+
+# Generated evaluation inputs and large outputs
+evaluation/**/*.zip
+evaluation/**/*.parquet
+evaluation/**/*.npz
+evaluation/**/*.npy
+evaluation/colab_qwen_jobicy_pilot.ipynb
+evaluation/openjobdata_text_recipe_1000.json
+evaluation/baseline_2026-10-19/jobs.json
+
+# Local credentials
+.env
+.env.*
+!.env.example

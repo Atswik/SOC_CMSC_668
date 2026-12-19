@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-10-19T21:06:28.134884+00:00",
+  "model": "BAAI/bge-small-en-v1.5",
+  "dimensions": 384,
+  "count": 315,
+  "source_snapshot": "data/jobicy_jobs.json"
+}

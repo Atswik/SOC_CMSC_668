@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="900" viewBox="0 0 1680 900">
+  <style>
+    .title { font: 700 23px Arial, sans-serif; fill: #111827; }
+    .body { font: 17px Arial, sans-serif; fill: #1F2937; }
+    .lane { font: 700 18px Arial, sans-serif; fill: #64748B; letter-spacing: 1.5px; }
+    .arrow { fill: none; stroke: #334155; stroke-width: 2.5; }
+    .label { font: 14px Arial, sans-serif; fill: #334155; }
+    .label-bg { fill: #FFFFFF; opacity: .94; }
+    .note { font: 16px Arial, sans-serif; fill: #475569; }
+  </style>
+  <defs><marker id="arrowhead" markerWidth="10" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#334155"/></marker></defs>
+  <rect width="1680" height="900" fill="#FFFFFF"/>
+  <text x="70" y="70" style="font: 700 34px Arial, sans-serif; fill: #111827;">System Design — Explainable Resume-to-Job Matching</text>
+  <text x="70" y="105" class="note">A conceptual view of how our service turns a resume into explainable job recommendations.</text>
+  <rect x="350" y="170" width="790" height="505" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="385" y="210" class="lane">OUR SERVICE — ONE FASTAPI APPLICATION</text>
+  <polyline points="290,442.5 400,427.5" class="arrow" marker-end="url(#arrowhead)"/><rect x="254" y="402" width="152" height="25" rx="5" class="label-bg"/><text x="330" y="420" class="label" text-anchor="middle">resume + preferences</text><polyline points="675,427.5 745,427.5" class="arrow" marker-end="url(#arrowhead)"/><rect x="634" y="402" width="152" height="25" rx="5" class="label-bg"/><text x="710" y="420" class="label" text-anchor="middle">candidate profile</text><polyline points="1095,427.5 1160,625 1235,715" class="arrow" marker-end="url(#arrowhead)"/><rect x="1084" y="607" width="152" height="25" rx="5" class="label-bg"/><text x="1160" y="625" class="label" text-anchor="middle">ranked results</text>
+  <line x1="1095" y1="427.5" x2="1235" y2="390" class="arrow" marker-start="url(#arrowhead)" marker-end="url(#arrowhead)"/>
+  <rect x="1040" y="390.75" width="250" height="43" rx="5" class="label-bg"/>
+  <text x="1165" y="406.75" class="label" text-anchor="middle">compatible embedding +</text>
+  <text x="1165" y="423.75" class="label" text-anchor="middle">nearby job groups</text>
+  <rect x="70" y="360" width="220" height="165" rx="14" fill="#DDEBFF" stroke="#3B82F6" stroke-width="2"/><text x="90" y="400" class="title">User Interface</text><text x="90" y="450" class="body">Upload resume</text><text x="90" y="474" class="body">Set location and remote preferences</text><text x="90" y="498" class="body">Review recommendations</text><rect x="400" y="300" width="275" height="255" rx="14" fill="#FFFFFF" stroke="#334155" stroke-width="2"/><text x="420" y="340" class="title">Resume Profile Service</text><text x="420" y="390" class="body">Parse the resume</text><text x="420" y="414" class="body">Remove personal identifiers</text><text x="420" y="438" class="body">Create a structured candidate profile</text><text x="420" y="462" class="body">Skills · roles · experience</text><text x="420" y="486" class="body">Education · preferences</text><rect x="745" y="250" width="350" height="355" rx="14" fill="#FFFFFF" stroke="#334155" stroke-width="2"/><text x="765" y="290" class="title">Semantic Matching and</text><text x="765" y="320" class="title">Ranking Service</text><text x="765" y="370" class="body">Create a compatible profile embedding</text><text x="765" y="394" class="body">Use centroids to find nearby job groups</text><text x="765" y="418" class="body">Compare individual job vectors</text><text x="765" y="442" class="body">Apply skills, experience, location,</text><text x="765" y="466" class="body">and remote-work filters</text><text x="765" y="490" class="body">Explain the compatibility score</text><rect x="1235" y="260" width="340" height="260" rx="14" fill="#DDF6EE" stroke="#0F766E" stroke-width="2"/><text x="1255" y="300" class="title">Open Jobs Semantic Index</text><text x="1255" y="350" class="body">Precomputed job embeddings</text><text x="1255" y="374" class="body">Centroid-based group index</text><text x="1255" y="398" class="body">Relevant job groups</text><text x="1255" y="422" class="body">Current job descriptions and links</text><rect x="1235" y="635" width="340" height="160" rx="14" fill="#E9E9E9" stroke="#475569" stroke-width="2"/><text x="1255" y="675" class="title">Explainable Top 10 Results</text><text x="1255" y="725" class="body">Compatibility score</text><text x="1255" y="749" class="body">Matched evidence and possible gaps</text><text x="1255" y="773" class="body">Application links</text>
+  <text x="70" y="840" class="note">Privacy: the raw resume stays in our service; we use a redacted, job-relevant candidate profile for semantic matching.</text>
+  <text x="70" y="870" class="note">Scalability: centroid routing reduces millions of jobs to a small candidate set before individual job comparison and hybrid reranking.</text>
+</svg>

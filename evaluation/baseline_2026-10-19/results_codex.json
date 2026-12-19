@@ -1,0 +1,75 @@
+{
+  "model": "BAAI/bge-small-en-v1.5",
+  "job_count": 315,
+  "label_source": "labels_codex.csv",
+  "profiles": [
+    {
+      "profile_id": "backend",
+      "semantic": {
+        "precision_at_10": 0.0,
+        "ndcg_at_10": 0.6399
+      },
+      "hybrid": {
+        "precision_at_10": 0.1,
+        "ndcg_at_10": 0.6554
+      }
+    },
+    {
+      "profile_id": "frontend",
+      "semantic": {
+        "precision_at_10": 0.1,
+        "ndcg_at_10": 0.7818
+      },
+      "hybrid": {
+        "precision_at_10": 0.1,
+        "ndcg_at_10": 0.7694
+      }
+    },
+    {
+      "profile_id": "data",
+      "semantic": {
+        "precision_at_10": 0.0,
+        "ndcg_at_10": 0.8256
+      },
+      "hybrid": {
+        "precision_at_10": 0.0,
+        "ndcg_at_10": 0.8234
+      }
+    },
+    {
+      "profile_id": "devops",
+      "semantic": {
+        "precision_at_10": 0.0,
+        "ndcg_at_10": 0.6736
+      },
+      "hybrid": {
+        "precision_at_10": 0.0,
+        "ndcg_at_10": 0.755
+      }
+    },
+    {
+      "profile_id": "security",
+      "semantic": {
+        "precision_at_10": 0.1,
+        "ndcg_at_10": 0.7829
+      },
+      "hybrid": {
+        "precision_at_10": 0.0,
+        "ndcg_at_10": 0.4934
+      }
+    }
+  ],
+  "semantic": {
+    "precision_at_10": 0.04,
+    "ndcg_at_10": 0.7408
+  },
+  "hybrid": {
+    "precision_at_10": 0.04,
+    "ndcg_at_10": 0.6993
+  },
+  "latency_ms": {
+    "median_semantic_search": 11.99,
+    "median_hybrid_rerank": 29.32,
+    "median_hybrid_total": 44.68
+  }
+}

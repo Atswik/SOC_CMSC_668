@@ -1,0 +1,62 @@
+{
+  "model_tokenizer": "Qwen/Qwen3-Embedding-0.6B",
+  "model_limit": 32768,
+  "jobs": 100000,
+  "input": "title plus full description, data:image base64 payloads removed",
+  "image_payloads_removed": 6,
+  "median_tokens": 655,
+  "p90_tokens": 1273,
+  "p99_tokens": 1979,
+  "max_tokens": 7942,
+  "max_token_job_id": "bamboohr:ems/235",
+  "over_512": 64673,
+  "over_1024": 20550,
+  "over_2048": 801,
+  "over_4096": 8,
+  "over_8192": 0,
+  "over_16384": 0,
+  "over_32768": 0,
+  "top_10": [
+    [
+      7942,
+      "bamboohr:ems/235"
+    ],
+    [
+      5939,
+      "bamboohr:ems/205"
+    ],
+    [
+      5012,
+      "icims:careers-rfacareers.icims.com/1128"
+    ],
+    [
+      4961,
+      "greenhouse:givedirectly/4736976005"
+    ],
+    [
+      4474,
+      "jazzhr:dunsky/lX8KRk7AFR"
+    ],
+    [
+      4454,
+      "ashbyhq:ashby/6a15668c-3f98-4404-8f1f-927cddfc5af7"
+    ],
+    [
+      4300,
+      "dayforce:thrift/candidateportal:en-US/32801"
+    ],
+    [
+      4110,
+      "csod:imcdgroup:6/1887"
+    ],
+    [
+      4027,
+      "icims:careers-ahmchealth.icims.com/28385"
+    ],
+    [
+      3975,
+      "greenhouse:warburgpincusllc/5381980008"
+    ]
+  ],
+  "elapsed_seconds": 63.4
+}

@@ -1,0 +1,11 @@
+{
+  "model": "Qwen/Qwen3-Embedding-0.6B",
+  "device": "Tesla T4",
+  "jobs": 1000,
+  "max_tokens": 3888,
+  "jobs_over_8192": 0,
+  "embedding_seconds": 187.4,
+  "jobs_per_second": 5.34,
+  "sample_sha256": "a32a05f26419a68a7f0a92523c9da53b80f1a9ed198d67d163f74db059539d19",
+  "selection": "every 100th row from pinned 100000-job snapshot"
+}

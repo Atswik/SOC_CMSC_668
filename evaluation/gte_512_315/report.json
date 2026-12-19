@@ -1,0 +1,223 @@
+{
+  "model": "Alibaba-NLP/gte-modernbert-base",
+  "max_tokens": 512,
+  "dimensions": 768,
+  "snapshot_sha256": "25fc7819eb924e51f3ba0580677e2df22b81e6f641d1f41e4c3c8c3d68711114",
+  "profiles_sha256": "a9300b7ced44a4511f70bc11b91126d76a11863c64c0cc54d69c5ef7810957cb",
+  "jobs": 315,
+  "jobs_over_limit": 296,
+  "candidate_profiles_over_limit": 0,
+  "job_embedding_seconds_after_warmup": 375.86,
+  "rankings": {
+    "backend": [
+      {
+        "job_id": "153504",
+        "score": 0.7212
+      },
+      {
+        "job_id": "155925",
+        "score": 0.708
+      },
+      {
+        "job_id": "155572",
+        "score": 0.7046
+      },
+      {
+        "job_id": "153195",
+        "score": 0.7041
+      },
+      {
+        "job_id": "155868",
+        "score": 0.7036
+      },
+      {
+        "job_id": "154248",
+        "score": 0.7036
+      },
+      {
+        "job_id": "155430",
+        "score": 0.7026
+      },
+      {
+        "job_id": "153227",
+        "score": 0.6992
+      },
+      {
+        "job_id": "153485",
+        "score": 0.6982
+      },
+      {
+        "job_id": "155233",
+        "score": 0.6963
+      }
+    ],
+    "frontend": [
+      {
+        "job_id": "153199",
+        "score": 0.7363
+      },
+      {
+        "job_id": "150844",
+        "score": 0.7354
+      },
+      {
+        "job_id": "155572",
+        "score": 0.7168
+      },
+      {
+        "job_id": "155383",
+        "score": 0.6992
+      },
+      {
+        "job_id": "155186",
+        "score": 0.6973
+      },
+      {
+        "job_id": "153380",
+        "score": 0.6914
+      },
+      {
+        "job_id": "155655",
+        "score": 0.689
+      },
+      {
+        "job_id": "155840",
+        "score": 0.6836
+      },
+      {
+        "job_id": "155231",
+        "score": 0.6812
+      },
+      {
+        "job_id": "153164",
+        "score": 0.6812
+      }
+    ],
+    "data": [
+      {
+        "job_id": "155864",
+        "score": 0.7173
+      },
+      {
+        "job_id": "155868",
+        "score": 0.7021
+      },
+      {
+        "job_id": "155873",
+        "score": 0.6919
+      },
+      {
+        "job_id": "150667",
+        "score": 0.6748
+      },
+      {
+        "job_id": "150666",
+        "score": 0.6685
+      },
+      {
+        "job_id": "153258",
+        "score": 0.6543
+      },
+      {
+        "job_id": "155241",
+        "score": 0.6538
+      },
+      {
+        "job_id": "155849",
+        "score": 0.6523
+      },
+      {
+        "job_id": "150863",
+        "score": 0.6514
+      },
+      {
+        "job_id": "155403",
+        "score": 0.6504
+      }
+    ],
+    "devops": [
+      {
+        "job_id": "155636",
+        "score": 0.7798
+      },
+      {
+        "job_id": "155574",
+        "score": 0.7788
+      },
+      {
+        "job_id": "154248",
+        "score": 0.7773
+      },
+      {
+        "job_id": "155236",
+        "score": 0.7764
+      },
+      {
+        "job_id": "155898",
+        "score": 0.7148
+      },
+      {
+        "job_id": "155494",
+        "score": 0.7041
+      },
+      {
+        "job_id": "153446",
+        "score": 0.7017
+      },
+      {
+        "job_id": "153504",
+        "score": 0.6948
+      },
+      {
+        "job_id": "151020",
+        "score": 0.6938
+      },
+      {
+        "job_id": "155639",
+        "score": 0.6938
+      }
+    ],
+    "security": [
+      {
+        "job_id": "155261",
+        "score": 0.6943
+      },
+      {
+        "job_id": "155742",
+        "score": 0.6836
+      },
+      {
+        "job_id": "155437",
+        "score": 0.6826
+      },
+      {
+        "job_id": "155838",
+        "score": 0.6772
+      },
+      {
+        "job_id": "155257",
+        "score": 0.6753
+      },
+      {
+        "job_id": "155194",
+        "score": 0.6655
+      },
+      {
+        "job_id": "155867",
+        "score": 0.6646
+      },
+      {
+        "job_id": "155874",
+        "score": 0.6611
+      },
+      {
+        "job_id": "153118",
+        "score": 0.6602
+      },
+      {
+        "job_id": "153102",
+        "score": 0.6597
+      }
+    ]
+  }
+}

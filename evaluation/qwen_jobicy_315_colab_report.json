@@ -1,0 +1,273 @@
+{
+  "model": "Qwen/Qwen3-Embedding-0.6B",
+  "model_limit": 32768,
+  "jobs": 315,
+  "jobs_over_limit": 0,
+  "max_job_tokens": 3591,
+  "job_embedding_seconds": 111.6,
+  "dimensions": 1024,
+  "snapshot_sha256": "25fc7819eb924e51f3ba0580677e2df22b81e6f641d1f41e4c3c8c3d68711114",
+  "profiles_sha256": "a9300b7ced44a4511f70bc11b91126d76a11863c64c0cc54d69c5ef7810957cb",
+  "rankings": {
+    "backend": [
+      {
+        "job_id": "155430",
+        "title": "Backend Engineer (Python),AI Engineering: Agent Foundations",
+        "score": 0.5629
+      },
+      {
+        "job_id": "155186",
+        "title": "Senior Software Engineer (Full-Stack, JavaScript)",
+        "score": 0.5613
+      },
+      {
+        "job_id": "155233",
+        "title": "Senior Software Engineer (Full Stack | Node.js & React | AI Focus)",
+        "score": 0.5555
+      },
+      {
+        "job_id": "155860",
+        "title": "Senior Software Engineer - AI Growth",
+        "score": 0.5529
+      },
+      {
+        "job_id": "155863",
+        "title": "Staff Software Engineer - Next-Gen",
+        "score": 0.5487
+      },
+      {
+        "job_id": "155383",
+        "title": "Senior Software Engineer - Full Stack/Front-end focused",
+        "score": 0.5453
+      },
+      {
+        "job_id": "155450",
+        "title": "Senior Backend Engineer, Platform",
+        "score": 0.5439
+      },
+      {
+        "job_id": "153341",
+        "title": "Forward Deployed Engineer, Python",
+        "score": 0.5422
+      },
+      {
+        "job_id": "155572",
+        "title": "Full Stack Engineer",
+        "score": 0.5409
+      },
+      {
+        "job_id": "155868",
+        "title": "Senior Software Engineer, Data",
+        "score": 0.5385
+      }
+    ],
+    "frontend": [
+      {
+        "job_id": "155665",
+        "title": "Full Stack Developer (Frontend-Focused) - Mexico",
+        "score": 0.5802
+      },
+      {
+        "job_id": "155186",
+        "title": "Senior Software Engineer (Full-Stack, JavaScript)",
+        "score": 0.5784
+      },
+      {
+        "job_id": "155661",
+        "title": "Full Stack Developer (Frontend-Focused) - Brazil",
+        "score": 0.5776
+      },
+      {
+        "job_id": "150844",
+        "title": "Mid Level Front End Engineer",
+        "score": 0.5774
+      },
+      {
+        "job_id": "155840",
+        "title": "Full Stack Developer (Frontend-Focused) - Canada",
+        "score": 0.57
+      },
+      {
+        "job_id": "155655",
+        "title": "Senior Fullstack Engineer",
+        "score": 0.5557
+      },
+      {
+        "job_id": "155195",
+        "title": "Senior Full Stack Engineer",
+        "score": 0.5442
+      },
+      {
+        "job_id": "155572",
+        "title": "Full Stack Engineer",
+        "score": 0.5355
+      },
+      {
+        "job_id": "155200",
+        "title": "Senior Backend Engineer",
+        "score": 0.5285
+      },
+      {
+        "job_id": "155199",
+        "title": "Staff Software Engineer",
+        "score": 0.5266
+      }
+    ],
+    "data": [
+      {
+        "job_id": "155868",
+        "title": "Senior Software Engineer, Data",
+        "score": 0.526
+      },
+      {
+        "job_id": "150666",
+        "title": "Data Engineer, Product Analytics",
+        "score": 0.5077
+      },
+      {
+        "job_id": "150667",
+        "title": "Data Scientist, Product Analytics",
+        "score": 0.5068
+      },
+      {
+        "job_id": "150584",
+        "title": "Data Engineer (Marketing Systems)",
+        "score": 0.504
+      },
+      {
+        "job_id": "153561",
+        "title": "Technical Consultant",
+        "score": 0.5031
+      },
+      {
+        "job_id": "155822",
+        "title": "Business Intelligence Analyst (Contractor)",
+        "score": 0.5026
+      },
+      {
+        "job_id": "155311",
+        "title": "Senior Software Engineer",
+        "score": 0.4992
+      },
+      {
+        "job_id": "155730",
+        "title": "Senior Software Engineer, Data Pipeline",
+        "score": 0.4912
+      },
+      {
+        "job_id": "153550",
+        "title": "Senior Revenue Operations Analyst",
+        "score": 0.4891
+      },
+      {
+        "job_id": "155864",
+        "title": "Senior Data Scientist",
+        "score": 0.4842
+      }
+    ],
+    "devops": [
+      {
+        "job_id": "155636",
+        "title": "Senior DevOps Engineer, Cloud Delivery",
+        "score": 0.6489
+      },
+      {
+        "job_id": "155574",
+        "title": "Senior DevOps Engineer",
+        "score": 0.6373
+      },
+      {
+        "job_id": "155236",
+        "title": "Senior Systems Engineer",
+        "score": 0.6371
+      },
+      {
+        "job_id": "153599",
+        "title": "Infrastructure Engineer",
+        "score": 0.5814
+      },
+      {
+        "job_id": "151020",
+        "title": "Infrastructure Engineer (Brazil)",
+        "score": 0.5793
+      },
+      {
+        "job_id": "153466",
+        "title": "Senior DevOps Engineer - Storage Platforms",
+        "score": 0.5683
+      },
+      {
+        "job_id": "154248",
+        "title": "Principal Software Engineer, DevOps",
+        "score": 0.5663
+      },
+      {
+        "job_id": "153417",
+        "title": "Senior Infrastructure Engineer, Core Systems",
+        "score": 0.5381
+      },
+      {
+        "job_id": "155898",
+        "title": "Distinguished Engineer, Core DevOps",
+        "score": 0.5369
+      },
+      {
+        "job_id": "153130",
+        "title": "Staff DevOps Engineer (Platform)",
+        "score": 0.5318
+      }
+    ],
+    "security": [
+      {
+        "job_id": "155874",
+        "title": "Senior Research Engineer",
+        "score": 0.5767
+      },
+      {
+        "job_id": "155838",
+        "title": "Threat Detection Analyst (Japanese Speaking desirable)",
+        "score": 0.5715
+      },
+      {
+        "job_id": "153341",
+        "title": "Forward Deployed Engineer, Python",
+        "score": 0.566
+      },
+      {
+        "job_id": "155171",
+        "title": "Detection & Response Lead",
+        "score": 0.5438
+      },
+      {
+        "job_id": "155169",
+        "title": "Detection & Response Engineer",
+        "score": 0.5408
+      },
+      {
+        "job_id": "155437",
+        "title": "Security Engineer",
+        "score": 0.5189
+      },
+      {
+        "job_id": "155429",
+        "title": "Senior Security Operations Engineer",
+        "score": 0.5152
+      },
+      {
+        "job_id": "155194",
+        "title": "Senior Detection Analyst",
+        "score": 0.5075
+      },
+      {
+        "job_id": "155261",
+        "title": "Staff Security Engineer",
+        "score": 0.5061
+      },
+      {
+        "job_id": "155883",
+        "title": "Security Operations Analyst- UK",
+        "score": 0.5033
+      }
+    ]
+  }
+}

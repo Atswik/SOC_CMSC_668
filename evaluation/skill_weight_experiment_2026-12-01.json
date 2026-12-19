@@ -1,0 +1,51 @@
+{
+  "source": "med2425/resume-job-fit-merged-v1 test split at f46f355",
+  "label_type": "External Qwen2.5-32B generated fit grades; not human judgments",
+  "scope": "Only labeled pairs for 30 resumes and 71 jobs; no production OpenJobData results",
+  "experience_screen": "Not applied; this experiment isolates the skill-weight effect",
+  "formula": "cosine similarity + weight * (shared detected skills / detected job skills)",
+  "split": "First five of each domain in frozen manifest for development; remaining five for holdout",
+  "weights": [
+    0.0,
+    0.01,
+    0.02,
+    0.03,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "development_ndcg_at_10": {
+    "0.0": 0.7855,
+    "0.01": 0.7826,
+    "0.02": 0.7808,
+    "0.03": 0.7814,
+    "0.05": 0.7885,
+    "0.1": 0.7748,
+    "0.2": 0.7531
+  },
+  "selected_weight": 0.05,
+  "holdout": {
+    "0.0": {
+      "ndcg_at_10": 0.8353,
+      "good_fit_at_10": 0.4667
+    },
+    "0.05": {
+      "ndcg_at_10": 0.8349,
+      "good_fit_at_10": 0.4867
+    },
+    "0.03": {
+      "ndcg_at_10": 0.8355,
+      "good_fit_at_10": 0.4733
+    }
+  },
+  "holdout_selected_minus_semantic_ndcg": {
+    "mean": -0.0004,
+    "bootstrap_95_percent_interval": [
+      -0.0149,
+      0.0147
+    ],
+    "better_resumes": 4,
+    "worse_resumes": 5,
+    "unchanged_resumes": 6
+  }
+}

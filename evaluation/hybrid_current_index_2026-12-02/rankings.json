@@ -1,0 +1,216 @@
+{
+  "active_manifest_sha256": "fc95a3975c068fd940d698867f2c7f9dcee086910ac6640c9ac37189584a0a8e",
+  "profile_source": "evaluation/profiles.json; five synthetic profiles",
+  "weights": [
+    0.0,
+    0.03,
+    0.05
+  ],
+  "profiles": [
+    {
+      "profile_id": "backend",
+      "variants": {
+        "0.0": [
+          "greenhouse:sphinxdefense/5294820008",
+          "ashbyhq:close/5bf4629b-d2ee-4129-980f-e31b96185c9c",
+          "breezy:carnegie-robotics/da3a9814ab75",
+          "ashbyhq:truelogic/8143f01b-0fd1-4163-8a36-7654417beaef",
+          "greenhouse:inthepocket/8248628",
+          "ashbyhq:what3words/a18113e1-c554-4bd6-a5c7-53a41c9c085d",
+          "greenhouse:pumpcareers/5457861008",
+          "breezy:delan-associates-inc/a9f86ba46772",
+          "greenhouse:cteph/4742641005",
+          "ashbyhq:safetykit/c77cf500-19ed-4483-8b17-d2764703ec55"
+        ],
+        "0.03": [
+          "greenhouse:sphinxdefense/5294820008",
+          "ashbyhq:close/5bf4629b-d2ee-4129-980f-e31b96185c9c",
+          "ashbyhq:what3words/a18113e1-c554-4bd6-a5c7-53a41c9c085d",
+          "greenhouse:pumpcareers/5457861008",
+          "breezy:carnegie-robotics/da3a9814ab75",
+          "ashbyhq:truelogic/8143f01b-0fd1-4163-8a36-7654417beaef",
+          "greenhouse:inthepocket/8248628",
+          "breezy:delan-associates-inc/a9f86ba46772",
+          "ashbyhq:safetykit/c77cf500-19ed-4483-8b17-d2764703ec55",
+          "gem:senndertechnologies-gmbh/T2F0c0pvYlBvc3Q6NzA3Njg1Mg=="
+        ],
+        "0.05": [
+          "greenhouse:sphinxdefense/5294820008",
+          "greenhouse:pumpcareers/5457861008",
+          "ashbyhq:what3words/a18113e1-c554-4bd6-a5c7-53a41c9c085d",
+          "ashbyhq:close/5bf4629b-d2ee-4129-980f-e31b96185c9c",
+          "breezy:carnegie-robotics/da3a9814ab75",
+          "ashbyhq:truelogic/8143f01b-0fd1-4163-8a36-7654417beaef",
+          "greenhouse:inthepocket/8248628",
+          "breezy:delan-associates-inc/a9f86ba46772",
+          "gem:senndertechnologies-gmbh/T2F0c0pvYlBvc3Q6NzA3Njg1Mg==",
+          "ashbyhq:safetykit/c77cf500-19ed-4483-8b17-d2764703ec55"
+        ]
+      }
+    },
+    {
+      "profile_id": "frontend",
+      "variants": {
+        "0.0": [
+          "ashbyhq:hyperliquid%20labs/2172f854-7005-4dde-8e33-de94aed0fb27",
+          "ashbyhq:trading212/c92c0cad-e6bb-431e-b2c5-11e9c19cd198",
+          "ashbyhq:trading212/86e40e1c-f276-40f8-8dfc-91f7710447cd",
+          "lever:momenti-inc/06b35993-e83c-4632-b810-bc59da3c0c87",
+          "breezy:higgs-live/6627adaa3ce9",
+          "jazzhr:ubnt/FjFvANrXQD",
+          "greenhouse:betsson/8236522",
+          "icims:careers-kingfisher2.icims.com/135731",
+          "greenhouse:avride/4300720009",
+          "greenhouse:lively43/6219949004"
+        ],
+        "0.03": [
+          "ashbyhq:hyperliquid%20labs/2172f854-7005-4dde-8e33-de94aed0fb27",
+          "ashbyhq:trading212/c92c0cad-e6bb-431e-b2c5-11e9c19cd198",
+          "ashbyhq:trading212/86e40e1c-f276-40f8-8dfc-91f7710447cd",
+          "lever:momenti-inc/06b35993-e83c-4632-b810-bc59da3c0c87",
+          "greenhouse:betsson/8236522",
+          "icims:careers-kingfisher2.icims.com/135731",
+          "jazzhr:ubnt/FjFvANrXQD",
+          "breezy:higgs-live/6627adaa3ce9",
+          "personio:cofinprolda:com/1436092",
+          "lever:theodo/b377a1f5-1f53-4498-b7d2-a175b8fd0a9f"
+        ],
+        "0.05": [
+          "ashbyhq:hyperliquid%20labs/2172f854-7005-4dde-8e33-de94aed0fb27",
+          "ashbyhq:trading212/c92c0cad-e6bb-431e-b2c5-11e9c19cd198",
+          "ashbyhq:trading212/86e40e1c-f276-40f8-8dfc-91f7710447cd",
+          "greenhouse:betsson/8236522",
+          "icims:careers-kingfisher2.icims.com/135731",
+          "personio:cofinprolda:com/1436092",
+          "jazzhr:ubnt/FjFvANrXQD",
+          "lever:momenti-inc/06b35993-e83c-4632-b810-bc59da3c0c87",
+          "breezy:higgs-live/6627adaa3ce9",
+          "lever:theodo/b377a1f5-1f53-4498-b7d2-a175b8fd0a9f"
+        ]
+      }
+    },
+    {
+      "profile_id": "data",
+      "variants": {
+        "0.0": [
+          "greenhouse:madisonlogicinc/4089011009",
+          "applicantpro:dexiangovernmentsolutions/4242311",
+          "adp:hendrickson:myjobs/5001228579406",
+          "gem:switchgrowth-com/T2F0c0pvYlBvc3Q6NDg4MDEy",
+          "lever:ttecdigital/79471562-48ca-4bdd-83de-001ba7dc0cf3",
+          "adp:accesscorpcareers:myjobs/5001218552706",
+          "greenhouse:whiteboardfederal/7508833",
+          "greenhouse:equalexperts/6992508002",
+          "pinpoint:snapanalytics/552201",
+          "icims:careers-lmi.icims.com/14002"
+        ],
+        "0.03": [
+          "applicantpro:dexiangovernmentsolutions/4242311",
+          "greenhouse:madisonlogicinc/4089011009",
+          "adp:hendrickson:myjobs/5001228579406",
+          "gem:switchgrowth-com/T2F0c0pvYlBvc3Q6NDg4MDEy",
+          "lever:ttecdigital/79471562-48ca-4bdd-83de-001ba7dc0cf3",
+          "icims:careers-lmi.icims.com/14002",
+          "isolved:ctpweb/1870828",
+          "lever:sambatv/908e859d-5688-44f0-815f-8b74779b6f74",
+          "greenhouse:whiteboardfederal/7508833",
+          "pinpoint:snapanalytics/552201"
+        ],
+        "0.05": [
+          "applicantpro:dexiangovernmentsolutions/4242311",
+          "adp:hendrickson:myjobs/5001228579406",
+          "greenhouse:madisonlogicinc/4089011009",
+          "lever:ttecdigital/79471562-48ca-4bdd-83de-001ba7dc0cf3",
+          "gem:switchgrowth-com/T2F0c0pvYlBvc3Q6NDg4MDEy",
+          "icims:careers-lmi.icims.com/14002",
+          "isolved:ctpweb/1870828",
+          "lever:sambatv/908e859d-5688-44f0-815f-8b74779b6f74",
+          "greenhouse:whiteboardfederal/7508833",
+          "greenhouse:gravitonresearchcapital/8147013002"
+        ]
+      }
+    },
+    {
+      "profile_id": "devops",
+      "variants": {
+        "0.0": [
+          "breezy:cronoseuropa/2352b111422e01",
+          "freshteam:sequoiaat/devops-engineer",
+          "dayforce:topsproducts/candidateportal:en-US/4109",
+          "greenhouse:map/8858002002",
+          "greenhouse:map/8733256002",
+          "icims:careers-springswindowfashions.icims.com/12830",
+          "greenhouse:roboyo/5001122101",
+          "breezy:shopritex/bcec62dc1296",
+          "jobvite:varonis/ojEPAfw6",
+          "jazzhr:improvado/NncNBMJ8rw"
+        ],
+        "0.03": [
+          "breezy:cronoseuropa/2352b111422e01",
+          "freshteam:sequoiaat/devops-engineer",
+          "dayforce:topsproducts/candidateportal:en-US/4109",
+          "greenhouse:map/8858002002",
+          "greenhouse:map/8733256002",
+          "greenhouse:roboyo/5001122101",
+          "breezy:shopritex/bcec62dc1296",
+          "icims:careers-springswindowfashions.icims.com/12830",
+          "jobvite:varonis/ojEPAfw6",
+          "jazzhr:improvado/NncNBMJ8rw"
+        ],
+        "0.05": [
+          "breezy:cronoseuropa/2352b111422e01",
+          "freshteam:sequoiaat/devops-engineer",
+          "dayforce:topsproducts/candidateportal:en-US/4109",
+          "greenhouse:map/8858002002",
+          "greenhouse:map/8733256002",
+          "greenhouse:roboyo/5001122101",
+          "breezy:shopritex/bcec62dc1296",
+          "jobvite:varonis/ojEPAfw6",
+          "jazzhr:improvado/NncNBMJ8rw",
+          "icims:careers-springswindowfashions.icims.com/12830"
+        ]
+      }
+    },
+    {
+      "profile_id": "security",
+      "variants": {
+        "0.0": [
+          "greenhouse:queracomputinginc/5411171008",
+          "isolved:esmcorp/1877075",
+          "ashbyhq:netgear/003d7564-802b-46cd-918d-7b0b13230bf6",
+          "lever:uvcyber/b472a418-1869-4395-8bc5-564876399197",
+          "greenhouse:spacex/8525400002",
+          "ashbyhq:human/ea42d809-6df4-49af-8632-aed21e825be8",
+          "greenhouse:bluestaq/4391992009",
+          "jazzhr:independentsoftware/88l54wVUJW",
+          "jazzhr:phoenixcybersecurity/X5OsCosoBf",
+          "icims:everwatch-everwatchsolutions.icims.com/3557"
+        ],
+        "0.03": [
+          "isolved:esmcorp/1877075",
+          "greenhouse:queracomputinginc/5411171008",
+          "ashbyhq:netgear/003d7564-802b-46cd-918d-7b0b13230bf6",
+          "lever:uvcyber/b472a418-1869-4395-8bc5-564876399197",
+          "ashbyhq:human/ea42d809-6df4-49af-8632-aed21e825be8",
+          "jazzhr:independentsoftware/88l54wVUJW",
+          "greenhouse:arcanaanalytics/4005201009",
+          "paycom:2023A21AC17739724A3721630319568C/107532",
+          "greenhouse:bluestaq/4391992009",
+          "jazzhr:solutions3llc/56t6Oeqt0m"
+        ],
+        "0.05": [
+          "isolved:esmcorp/1877075",
+          "greenhouse:queracomputinginc/5411171008",
+          "ashbyhq:netgear/003d7564-802b-46cd-918d-7b0b13230bf6",
+          "lever:uvcyber/b472a418-1869-4395-8bc5-564876399197",
+          "ashbyhq:human/ea42d809-6df4-49af-8632-aed21e825be8",
+          "jazzhr:independentsoftware/88l54wVUJW",
+          "greenhouse:arcanaanalytics/4005201009",
+          "paycom:2023A21AC17739724A3721630319568C/107532",
+          "jazzhr:solutions3llc/56t6Oeqt0m",
+          "dayforce:twh/candidateportal:en-US/3572"
+        ]
+      }
+    }
+  ]
+}

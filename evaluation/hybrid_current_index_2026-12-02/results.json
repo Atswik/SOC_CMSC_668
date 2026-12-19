@@ -1,0 +1,110 @@
+{
+  "label_source": "labels_blind.csv; rater identity is not verified by this script",
+  "labels_sha256": "d04e81bcd7f3a6d9bc2923915efa06b7f48e586b30532e6df59a1aa034c2b2d6",
+  "label_counts": {
+    "0": 0,
+    "1": 58,
+    "2": 2
+  },
+  "profiles": [
+    {
+      "profile_id": "backend",
+      "weights": {
+        "0.0": {
+          "ndcg_at_10": 0.7962,
+          "good_fit_at_10": 0.1
+        },
+        "0.03": {
+          "ndcg_at_10": 0.826,
+          "good_fit_at_10": 0.1
+        },
+        "0.05": {
+          "ndcg_at_10": 0.8872,
+          "good_fit_at_10": 0.1
+        }
+      }
+    },
+    {
+      "profile_id": "frontend",
+      "weights": {
+        "0.0": {
+          "ndcg_at_10": 1.0,
+          "good_fit_at_10": 0.1
+        },
+        "0.03": {
+          "ndcg_at_10": 1.0,
+          "good_fit_at_10": 0.1
+        },
+        "0.05": {
+          "ndcg_at_10": 1.0,
+          "good_fit_at_10": 0.1
+        }
+      }
+    },
+    {
+      "profile_id": "data",
+      "weights": {
+        "0.0": {
+          "ndcg_at_10": 1.0,
+          "good_fit_at_10": 0.0
+        },
+        "0.03": {
+          "ndcg_at_10": 1.0,
+          "good_fit_at_10": 0.0
+        },
+        "0.05": {
+          "ndcg_at_10": 1.0,
+          "good_fit_at_10": 0.0
+        }
+      }
+    },
+    {
+      "profile_id": "devops",
+      "weights": {
+        "0.0": {
+          "ndcg_at_10": 1.0,
+          "good_fit_at_10": 0.0
+        },
+        "0.03": {
+          "ndcg_at_10": 1.0,
+          "good_fit_at_10": 0.0
+        },
+        "0.05": {
+          "ndcg_at_10": 1.0,
+          "good_fit_at_10": 0.0
+        }
+      }
+    },
+    {
+      "profile_id": "security",
+      "weights": {
+        "0.0": {
+          "ndcg_at_10": 1.0,
+          "good_fit_at_10": 0.0
+        },
+        "0.03": {
+          "ndcg_at_10": 1.0,
+          "good_fit_at_10": 0.0
+        },
+        "0.05": {
+          "ndcg_at_10": 1.0,
+          "good_fit_at_10": 0.0
+        }
+      }
+    }
+  ],
+  "mean": {
+    "0.0": {
+      "ndcg_at_10": 0.9592,
+      "good_fit_at_10": 0.04
+    },
+    "0.03": {
+      "ndcg_at_10": 0.9652,
+      "good_fit_at_10": 0.04
+    },
+    "0.05": {
+      "ndcg_at_10": 0.9774,
+      "good_fit_at_10": 0.04
+    }
+  }
+}

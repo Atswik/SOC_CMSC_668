@@ -1,0 +1,77 @@
+profile_id,job_id,job_title,relevance_0_1_2,notes,in_bge_top10,in_qwen_top10
+backend,155430,"Backend Engineer (Python),AI Engineering: Agent Foundations",1,Python backend fits; agent/LLM framework experience is unstated.,True,True
+backend,153341,"Forward Deployed Engineer, Python",1,Python fits; asks 5+ years and customer-facing delivery.,True,True
+backend,155806,"Backend Engineer (Ruby), AI Engineering: Agent Foundations",1,Backend APIs fit; production Ruby on Rails is required.,True,False
+backend,155809,"Backend Engineer (Ruby), Create: Change Record",1,Backend role fits; Ruby experience is not shown.,True,False
+backend,155428,"Backend Engineer, Create: Repository Management",1,Backend role fits; GitLab/Ruby stack is not shown.,True,False
+backend,155233,Senior Software Engineer (Full Stack | Node.js & React | AI Focus),0,Requires 8+ years and Node.js/React full-stack work.,True,True
+backend,150902,Software Engineer,1,Python/AWS fit; full-stack React and AI work are unstated.,True,False
+backend,155200,Senior Backend Engineer,1,Backend systems fit; senior ownership is not established.,True,False
+backend,153164,Junior Software Engineer,1,Python fits; role also expects React and AI full-stack work.,True,False
+backend,150846,Software engineer,1,Software engineering overlaps; full-stack experience is unclear.,True,False
+backend,155186,"Senior Software Engineer (Full-Stack, JavaScript)",0,"Requires 10+ years and JavaScript full-stack work, unlike this Python backend profile.",False,True
+backend,155860,Senior Software Engineer - AI Growth,1,Backend services overlap; asks 5+ years and AI growth/data-pipeline experience.,False,True
+backend,155863,Staff Software Engineer - Next-Gen,0,Staff full-stack leadership and C#/.NET/React stack do not match this three-year backend profile.,False,True
+backend,155383,Senior Software Engineer - Full Stack/Front-end focused,0,Senior frontend-focused full-stack role differs from the Python backend profile.,False,True
+backend,155450,"Senior Backend Engineer, Platform",1,Backend platform work overlaps; asks 5+ years and broad cloud/platform ownership.,False,True
+backend,155572,Full Stack Engineer,1,API work overlaps; Go and React full-stack delivery are unstated.,False,True
+backend,155868,"Senior Software Engineer, Data",1,Python/SQL overlap; data engineering and 5+ years are unstated.,False,True
+frontend,155186,"Senior Software Engineer (Full-Stack, JavaScript)",1,React/TypeScript fit; requires 10+ years and technical leadership.,True,True
+frontend,155665,Full Stack Developer (Frontend-Focused) - Mexico,1,Frontend work fits; PHP/WordPress/Drupal expertise is missing.,True,True
+frontend,155840,Full Stack Developer (Frontend-Focused) - Canada,1,Frontend work fits; PHP/WordPress/Drupal expertise is missing.,True,True
+frontend,150844,Mid Level Front End Engineer,2,Mid-level React/TypeScript work matches three years of experience.,True,True
+frontend,155661,Full Stack Developer (Frontend-Focused) - Brazil,1,Frontend work fits; PHP/WordPress/Drupal expertise is missing.,True,True
+frontend,155233,Senior Software Engineer (Full Stack | Node.js & React | AI Focus),1,React/TypeScript fit; requires 8+ years and backend ownership.,True,False
+frontend,155572,Full Stack Engineer,1,React/TypeScript fit; backend Go experience is not shown.,True,True
+frontend,155655,Senior Fullstack Engineer,1,Frontend overlap; needs 5+ years of full-stack delivery.,True,True
+frontend,155231,Full Stack Web Engineer,1,React overlaps; enterprise WordPress/PHP is central.,True,False
+frontend,155200,Senior Backend Engineer,0,Senior backend engineering differs from the frontend profile.,True,True
+frontend,155195,Senior Full Stack Engineer,1,Frontend overlap; senior full-stack ownership is unclear.,False,True
+frontend,155199,Staff Software Engineer,0,Staff full-stack role asks 7+ years and deep backend ownership.,False,True
+data,155746,Machine Learning Engineer (Governance ML Platform),1,ML overlaps; production ML infrastructure is not shown.,True,False
+data,155584,Data Science Manager,0,Data-science management experience is not shown.,True,False
+data,155653,Machine Learning Engineer,1,ML overlaps; algorithm and systems engineering depth is unclear.,True,False
+data,153362,Applied AI/ML Engineer,1,Python/ML fit; deployed models and LLM systems are unstated.,True,False
+data,150584,Data Engineer (Marketing Systems),1,Python/SQL fit; marketing tracking and pipeline tools are missing.,True,True
+data,153263,Analytics Engineer II,1,SQL/data work fits; dbt and warehouse experience are missing.,True,False
+data,155403,Head of Data Science,0,Head of Data Science requires leadership not shown.,True,False
+data,155581,"Data Director, EU",0,Director role requires senior strategy and leadership.,True,False
+data,155537,Analytics Engineer,1,SQL/data work fits; dbt and event tracking are unstated.,True,False
+data,155397,Senior Analytics Engineer,1,Analytics overlap; senior dbt/Snowflake ownership is unstated.,True,False
+data,155868,"Senior Software Engineer, Data",1,Python/SQL data pipelines overlap; asks 5+ years and software engineering depth.,False,True
+data,150666,"Data Engineer, Product Analytics",1,Data engineering is related; asks 7+ years of ETL and modeling.,False,True
+data,150667,"Data Scientist, Product Analytics",1,Data science and Python/SQL fit; asks at least 6 years of analytics work.,False,True
+data,153561,Technical Consultant,1,SQL/data migration overlaps; customer implementation consulting is unstated.,False,True
+data,155822,Business Intelligence Analyst (Contractor),2,"BI analysis, Python/SQL/Pandas, and presenting findings match the profile.",False,True
+data,155311,Senior Software Engineer,0,Senior platform software engineer for data-science tooling is a different role.,False,True
+data,155730,"Senior Software Engineer, Data Pipeline",1,Python/SQL data pipelines overlap; senior engineering depth is unstated.,False,True
+data,153550,Senior Revenue Operations Analyst,1,SQL and analytics overlap; revenue operations and sales forecasting are unstated.,False,True
+data,155864,Senior Data Scientist,1,Data science and Python/SQL fit; senior scope and four years are not established.,False,True
+devops,155636,"Senior DevOps Engineer, Cloud Delivery",1,"AWS/CI/CD fit; asks 7+ years, Kubernetes, and Terraform.",True,True
+devops,155574,Senior DevOps Engineer,1,AWS/DevOps fit; infrastructure-as-code experience is missing.,True,True
+devops,153466,Senior DevOps Engineer - Storage Platforms,0,Specialized enterprise storage/Kubernetes experience is missing.,True,True
+devops,153485,Infrastructure Software Engineer,0,Distributed backend and OS internals differ from DevOps profile.,True,False
+devops,155494,Senior DevOps Engineer,1,Cloud/DevOps work fits; senior scope is not evidenced.,True,False
+devops,155236,Senior Systems Engineer,1,AWS/Azure fit; deep Linux/Kubernetes/IaC depth is unstated.,True,True
+devops,154248,"Principal Software Engineer, DevOps",0,Principal engineering scope is not shown.,True,True
+devops,155923,QA/DevOps Engineer,0,Oracle ERP QA automation differs from DevOps experience.,True,False
+devops,150590,Senior System Engineer (Virtual Private Cloud Team),0,Specialized virtual-network engineering is not shown.,True,False
+devops,153326,Multigres Deployment Engineer,1,Deployment overlap; Go/Kubernetes operator work is unstated.,True,False
+devops,153599,Infrastructure Engineer,1,Cloud infrastructure/CI-CD fit; asks 5+ years and Kubernetes/Terraform.,False,True
+devops,151020,Infrastructure Engineer (Brazil),1,Cloud infrastructure fits; asks 7+ years and deeper Kubernetes/Terraform.,False,True
+devops,153417,"Senior Infrastructure Engineer, Core Systems",1,Infrastructure automation overlaps; senior systems/datacenter depth is unstated.,False,True
+devops,155898,"Distinguished Engineer, Core DevOps",0,Distinguished engineer requires 10+ years and organization-wide leadership.,False,True
+devops,153130,Staff DevOps Engineer (Platform),0,Staff DevOps role asks 8+ years and Kubernetes/Terraform leadership.,False,True
+security,155838,Threat Detection Analyst (Japanese Speaking desirable),1,Threat detection/IR fit; WAF and web-security depth is unclear.,True,True
+security,155883,Security Operations Analyst- UK,2,SOC threat detection and incident response match the profile.,True,True
+security,155169,Detection & Response Engineer,1,Detection/IR fit; asks 6+ years and cloud detection depth.,True,True
+security,153341,"Forward Deployed Engineer, Python",0,Customer-facing Python integration role is not security analysis.,True,True
+security,155257,Senior Cloud Security Engineer,1,Cloud security overlaps; asks 5+ years and Terraform.,True,False
+security,155261,Staff Security Engineer,0,Staff security role asks 8+ years and broad engineering depth.,True,True
+security,155171,Detection & Response Lead,1,Detection/IR fit; team leadership is not shown.,True,True
+security,153123,"Manager, Security Incident Response",0,Incident response management experience is not shown.,True,False
+security,155194,Senior Detection Analyst,1,Detection work fits; senior EDR specialization is unclear.,True,True
+security,155822,Business Intelligence Analyst (Contractor),0,Business intelligence is a different role.,True,False
+security,155874,Senior Research Engineer,1,Vulnerability research/response overlaps; senior research depth is unstated.,False,True
+security,155437,Security Engineer,1,Security engineering and incident response overlap; asks 5+ years and GRC/architecture.,False,True
+security,155429,Senior Security Operations Engineer,1,Security operations/incident response fit; asks 5+ years and insider-threat depth.,False,True

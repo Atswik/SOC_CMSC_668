@@ -1,0 +1,202 @@
+{
+  "rubric": "Assistant provisional grades. 2=good role and skill fit; 1=related but material skill/experience gap; 0=different role or clear mismatch. Location not assessed. The same grade is used for a candidate/job pair in both rankings. Not independent human ground truth.",
+  "profile_metrics": {
+    "backend": {
+      "bge": {
+        "precision_at_10": 0.0,
+        "plausible_at_10": 0.9,
+        "ndcg_at_10": 0.922,
+        "grades": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "qwen": {
+        "precision_at_10": 0.0,
+        "plausible_at_10": 0.6,
+        "ndcg_at_10": 0.588,
+        "grades": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "top10_overlap": 3
+    },
+    "frontend": {
+      "bge": {
+        "precision_at_10": 0.1,
+        "plausible_at_10": 0.9,
+        "ndcg_at_10": 0.782,
+        "grades": [
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      "qwen": {
+        "precision_at_10": 0.1,
+        "plausible_at_10": 0.8,
+        "ndcg_at_10": 0.736,
+        "grades": [
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      "top10_overlap": 8
+    },
+    "data": {
+      "bge": {
+        "precision_at_10": 0.0,
+        "plausible_at_10": 0.7,
+        "ndcg_at_10": 0.499,
+        "grades": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "qwen": {
+        "precision_at_10": 0.1,
+        "plausible_at_10": 0.9,
+        "ndcg_at_10": 0.752,
+        "grades": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "top10_overlap": 1
+    },
+    "devops": {
+      "bge": {
+        "precision_at_10": 0.0,
+        "plausible_at_10": 0.5,
+        "ndcg_at_10": 0.674,
+        "grades": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "qwen": {
+        "precision_at_10": 0.0,
+        "plausible_at_10": 0.6,
+        "ndcg_at_10": 0.826,
+        "grades": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "top10_overlap": 5
+    },
+    "security": {
+      "bge": {
+        "precision_at_10": 0.1,
+        "plausible_at_10": 0.6,
+        "ndcg_at_10": 0.706,
+        "grades": [
+          1,
+          2,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      "qwen": {
+        "precision_at_10": 0.1,
+        "plausible_at_10": 0.8,
+        "ndcg_at_10": 0.691,
+        "grades": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          2
+        ]
+      },
+      "top10_overlap": 7
+    }
+  },
+  "mean": {
+    "bge": {
+      "precision_at_10": 0.04,
+      "plausible_at_10": 0.72,
+      "ndcg_at_10": 0.717
+    },
+    "qwen": {
+      "precision_at_10": 0.06,
+      "plausible_at_10": 0.74,
+      "ndcg_at_10": 0.719
+    }
+  }
+}
